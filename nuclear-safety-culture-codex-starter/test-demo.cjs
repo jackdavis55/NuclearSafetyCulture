@@ -1,0 +1,24 @@
+const fs = require('fs');
+const vm = require('vm');
+const assert = require('assert');
+const path = require('path');
+const html = fs.readFileSync(path.join(__dirname, 'nuclear-safety-culture-prototype.html'), 'utf8');
+const js = html.slice(html.indexOf('<script>') + 8, html.lastIndexOf('</script>')).replace("window.addEventListener('hashchange',route);route();", '');
+vm.runInNewContext(js + `
+assert.equal(DATA.responses.length,384);
+assert.equal(DATA.questions.length,36);
+let all=chosen(), a=metric(all,allIndices), sc=domainScores(all);
+assert.equal(sc.filter(x=>x.category==='strength').length,3);
+assert.equal(sc.filter(x=>x.category==='concern').length,2);
+assert.equal(classify({F:75,U:15}),'strength');
+assert.equal(classify({F:55,U:24.99}),'afi');
+assert.equal(classify({F:81,U:25}),'concern');
+filters.department='Operations';assert.equal(chosen().length,96);
+filters.group='Control operations';assert.equal(chosen().length,48);
+filters.team='Control A';assert.equal(chosen().length,24);
+filters.age='60+';assert.equal(metric(chosen(),allIndices),null);
+filters={};assert.equal(chosen().length,384);
+assert.equal(metric(all.slice(0,9),allIndices),null);
+assert.equal(metric(all.slice(0,10),allIndices).people,10);
+console.log('Passed: '+a.F.toFixed(1)+'% favourable; '+a.n+' applicable ratings; cohort filters and thresholds.');
+`,{console,assert});

@@ -1,0 +1,3 @@
+project_id = "nuclear-safety-culture"
+[db.seed]
+enabled = false

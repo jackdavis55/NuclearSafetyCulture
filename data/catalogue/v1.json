@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "fictional": true,
+  "campaign": {
+    "id": "demo-2026",
+    "title": "Safety Culture Pulse 2026",
+    "questionSetVersion": "1.0",
+    "status": "closed",
+    "population": 500,
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-30",
+    "minCohort": 10
+  },
+  "scale": {
+    "1": "Strongly disagree",
+    "2": "Disagree",
+    "3": "Neither agree nor disagree",
+    "4": "Agree",
+    "5": "Strongly agree",
+    "null": "Not applicable / unable to judge"
+  },
+  "domains": [
+    {
+      "id": "leadership",
+      "name": "Leadership commitment",
+      "short": "Leadership",
+      "inpoWano": "LA",
+      "nrc": "Leadership safety values and actions",
+      "onr": "Senior leadership; line management",
+      "insagSection": "3.1; 3.2",
+      "concept": "Senior leaders; line management"
+    },
+    {
+      "id": "accountability",
+      "name": "Personal accountability",
+      "short": "Accountability",
+      "inpoWano": "PA",
+      "nrc": "Personal accountability",
+      "onr": "Accountability; immersion",
+      "insagSection": "3.2; 3.3",
+      "concept": "Personal ownership"
+    },
+    {
+      "id": "challenge",
+      "name": "Questioning attitude",
+      "short": "Challenge",
+      "inpoWano": "QA",
+      "nrc": "Questioning attitude",
+      "onr": "Challenge",
+      "insagSection": "3.3",
+      "concept": "Questioning attitude"
+    },
+    {
+      "id": "communication",
+      "name": "Safety communication",
+      "short": "Communication",
+      "inpoWano": "CO",
+      "nrc": "Effective safety communication",
+      "onr": "Senior leadership; line management; immersion",
+      "insagSection": "3.3",
+      "concept": "Communication"
+    },
+    {
+      "id": "decisions",
+      "name": "Decisions & work control",
+      "short": "Work control",
+      "inpoWano": "DM; WP",
+      "nrc": "Work processes (DM in NUREG-2165 common language)",
+      "onr": "Challenge; line management; reporting",
+      "insagSection": "3.2; 3.3",
+      "concept": "Rigorous and prudent approach"
+    },
+    {
+      "id": "respect",
+      "name": "Respect & just culture",
+      "short": "Respect",
+      "inpoWano": "WE; PA",
+      "nrc": "Respectful work environment; personal accountability",
+      "onr": "Immersion; accountability",
+      "insagSection": "3.2; 3.3",
+      "concept": "Fair environment and engagement"
+    },
+    {
+      "id": "learning",
+      "name": "Continuous learning",
+      "short": "Learning",
+      "inpoWano": "CL",
+      "nrc": "Continuous learning",
+      "onr": "Immersion; challenge",
+      "insagSection": "3.2; 3.3",
+      "concept": "Competence and learning"
+    },
+    {
+      "id": "resolution",
+      "name": "Problem resolution",
+      "short": "Resolution",
+      "inpoWano": "PI",
+      "nrc": "Problem identification and resolution",
+      "onr": "Reporting; accountability; challenge",
+      "insagSection": "3.2",
+      "concept": "Review and corrective action"
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking up & reporting",
+      "short": "Speak up",
+      "inpoWano": "RC",
+      "nrc": "Environment for raising concerns",
+      "onr": "Reporting",
+      "insagSection": "3.2; 3.3",
+      "concept": "Openness to concerns"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "domain": "leadership",
+      "text": "Senior leaders demonstrate through their decisions that nuclear safety takes priority over delivery pressures.",
+      "traitRefs": "LA; DM",
+      "onrAttribute": "Senior leadership – consistency",
+      "insagSection": "3.1; 3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q02",
+      "domain": "leadership",
+      "text": "Senior leaders explain the nuclear safety implications of major organisational decisions.",
+      "traitRefs": "LA; CO",
+      "onrAttribute": "Senior leadership – communication",
+      "insagSection": "3.1; 3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q03",
+      "domain": "leadership",
+      "text": "My immediate manager acts consistently with the nuclear safety expectations they set.",
+      "traitRefs": "LA",
+      "onrAttribute": "Line management – consistency",
+      "insagSection": "3.1; 3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q04",
+      "domain": "leadership",
+      "text": "My immediate manager makes time to understand nuclear safety challenges faced by our team.",
+      "traitRefs": "LA; WE",
+      "onrAttribute": "Line management – openness",
+      "insagSection": "3.1; 3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q05",
+      "domain": "accountability",
+      "text": "People in my team understand their personal responsibilities for nuclear safety.",
+      "traitRefs": "PA",
+      "onrAttribute": "Accountability – presence",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q06",
+      "domain": "accountability",
+      "text": "People in my team take ownership of safety-related commitments until they are fulfilled.",
+      "traitRefs": "PA",
+      "onrAttribute": "Accountability – presence",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q07",
+      "domain": "accountability",
+      "text": "I understand how my own work contributes to nuclear safety, even when its effects are indirect.",
+      "traitRefs": "PA",
+      "onrAttribute": "Immersion – engaged",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q08",
+      "domain": "accountability",
+      "text": "People in my team take action when they notice work falling below agreed safety standards.",
+      "traitRefs": "PA; PI",
+      "onrAttribute": "Accountability – presence",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q09",
+      "domain": "challenge",
+      "text": "People in my team challenge assumptions when the evidence is uncertain.",
+      "traitRefs": "QA",
+      "onrAttribute": "Challenge – questioning attitude",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q10",
+      "domain": "challenge",
+      "text": "People pause work or decisions when safety conditions are unclear.",
+      "traitRefs": "QA; DM",
+      "onrAttribute": "Challenge – questioning attitude",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q11",
+      "domain": "challenge",
+      "text": "Small deviations from expected conditions are treated as possible warning signs.",
+      "traitRefs": "QA; PI",
+      "onrAttribute": "Challenge – sensitivity to weak signals",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q12",
+      "domain": "challenge",
+      "text": "Constructive challenge is welcomed regardless of the person's seniority.",
+      "traitRefs": "QA; WE",
+      "onrAttribute": "Challenge – questioning attitude",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q13",
+      "domain": "communication",
+      "text": "People receive the safety information they need before starting their work.",
+      "traitRefs": "CO; WP",
+      "onrAttribute": "Line management – communication",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q14",
+      "domain": "communication",
+      "text": "Safety-relevant information is passed reliably between teams and work groups.",
+      "traitRefs": "CO; PA",
+      "onrAttribute": "Line management – communication",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q15",
+      "domain": "communication",
+      "text": "Managers explain why important safety requirements apply, rather than just what must be done.",
+      "traitRefs": "CO",
+      "onrAttribute": "Reporting – informed compliance",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q16",
+      "domain": "communication",
+      "text": "I receive clear information about significant lessons that affect my work.",
+      "traitRefs": "CO; CL",
+      "onrAttribute": "Immersion – engaged",
+      "insagSection": "3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q17",
+      "domain": "decisions",
+      "text": "When delivery objectives conflict with nuclear safety requirements, safety requirements determine the outcome.",
+      "traitRefs": "DM; LA",
+      "onrAttribute": "Line management – consistency",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q18",
+      "domain": "decisions",
+      "text": "Decisions affecting nuclear safety account for uncertainty before work proceeds.",
+      "traitRefs": "DM; QA",
+      "onrAttribute": "Challenge – sensitivity to weak signals",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q19",
+      "domain": "decisions",
+      "text": "Work is planned with sufficient time and resources to meet nuclear safety requirements.",
+      "traitRefs": "WP; LA",
+      "onrAttribute": "Line management – consistency",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q20",
+      "domain": "decisions",
+      "text": "People follow approved work controls rather than relying on informal shortcuts.",
+      "traitRefs": "WP; PA",
+      "onrAttribute": "Reporting – informed compliance",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q21",
+      "domain": "respect",
+      "text": "People in my team are treated with respect regardless of role or background.",
+      "traitRefs": "WE",
+      "onrAttribute": "Immersion – feeling valued",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q22",
+      "domain": "respect",
+      "text": "When mistakes occur, managers seek to understand the circumstances before assigning individual responsibility.",
+      "traitRefs": "WE; PI",
+      "onrAttribute": "Accountability – just culture",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q23",
+      "domain": "respect",
+      "text": "People who contribute to improving nuclear safety feel that their input is valued.",
+      "traitRefs": "WE; LA",
+      "onrAttribute": "Immersion – feeling valued",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q24",
+      "domain": "respect",
+      "text": "Relevant staff are actively involved in improving the safety of their work.",
+      "traitRefs": "WE; WP",
+      "onrAttribute": "Immersion – engaged",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q25",
+      "domain": "learning",
+      "text": "Training prepares me for the nuclear safety responsibilities of my role.",
+      "traitRefs": "CL; LA",
+      "onrAttribute": "Immersion – engaged",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q26",
+      "domain": "learning",
+      "text": "Our team uses relevant experience from other organisations to improve its work.",
+      "traitRefs": "CL",
+      "onrAttribute": "Challenge – sensitivity to weak signals",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q27",
+      "domain": "learning",
+      "text": "People discuss near misses to understand what can be learned from them.",
+      "traitRefs": "CL; PI",
+      "onrAttribute": "Challenge – sensitivity to weak signals",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q28",
+      "domain": "learning",
+      "text": "Lessons from past events are incorporated into everyday working practices.",
+      "traitRefs": "CL; WP",
+      "onrAttribute": "Immersion – engaged",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q29",
+      "domain": "resolution",
+      "text": "Potential nuclear safety problems are recorded even when they have not yet caused harm.",
+      "traitRefs": "PI; QA",
+      "onrAttribute": "Challenge – sensitivity to weak signals",
+      "insagSection": "3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q30",
+      "domain": "resolution",
+      "text": "Safety-related problems are investigated to understand their underlying causes.",
+      "traitRefs": "PI",
+      "onrAttribute": "Accountability – just culture",
+      "insagSection": "3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q31",
+      "domain": "resolution",
+      "text": "Corrective actions are completed within timescales that reflect their safety significance.",
+      "traitRefs": "PI",
+      "onrAttribute": "Accountability – presence",
+      "insagSection": "3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q32",
+      "domain": "resolution",
+      "text": "The effectiveness of safety-related corrective actions is checked after implementation.",
+      "traitRefs": "PI; CL",
+      "onrAttribute": "Reporting – confidence",
+      "insagSection": "3.2",
+      "reverse": false
+    },
+    {
+      "id": "Q33",
+      "domain": "speaking",
+      "text": "I can raise a nuclear safety concern without fearing unfair consequences.",
+      "traitRefs": "RC",
+      "onrAttribute": "Reporting – feeling safe",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q34",
+      "domain": "speaking",
+      "text": "I know which reporting route to use if raising a concern through my management chain is uncomfortable.",
+      "traitRefs": "RC",
+      "onrAttribute": "Reporting – informed compliance",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q35",
+      "domain": "speaking",
+      "text": "People who raise nuclear safety concerns are taken seriously.",
+      "traitRefs": "RC; WE",
+      "onrAttribute": "Reporting – confidence",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    },
+    {
+      "id": "Q36",
+      "domain": "speaking",
+      "text": "I trust that nuclear safety concerns will receive an appropriate response.",
+      "traitRefs": "RC; PI",
+      "onrAttribute": "Reporting – confidence",
+      "insagSection": "3.2; 3.3",
+      "reverse": false
+    }
+  ],
+  "taxonomy": {
+    "Operations": {
+      "Control operations": [
+        "Control A",
+        "Control B"
+      ],
+      "Field operations": [
+        "Field A",
+        "Field B"
+      ]
+    },
+    "Engineering": {
+      "Design engineering": [
+        "Design A",
+        "Design B"
+      ],
+      "Plant engineering": [
+        "Plant A",
+        "Plant B"
+      ]
+    },
+    "Maintenance": {
+      "Mechanical": [
+        "Mechanical A",
+        "Mechanical B"
+      ],
+      "Electrical & I&C": [
+        "Electrical A",
+        "Electrical B"
+      ]
+    },
+    "Safety & Assurance": {
+      "Nuclear safety": [
+        "Safety A",
+        "Safety B"
+      ],
+      "Independent assurance": [
+        "Assurance A",
+        "Assurance B"
+      ]
+    }
+  },
+  "demographics": {
+    "nationality": [
+      "UK",
+      "Irish",
+      "French",
+      "Indian",
+      "Other / multiple",
+      "Prefer not to say"
+    ],
+    "age": [
+      "18–29",
+      "30–39",
+      "40–49",
+      "50–59",
+      "60+",
+      "Prefer not to say"
+    ],
+    "gender": [
+      "Woman",
+      "Man",
+      "Non-binary / self-described",
+      "Prefer not to say"
+    ],
+    "role": [
+      "Individual contributor",
+      "Supervisor / team lead",
+      "Manager",
+      "Contractor",
+      "Prefer not to say"
+    ]
+  }
+}
